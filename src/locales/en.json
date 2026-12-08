@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "homeTitle": "ClipFX — On-Device Optical Video Effects for iOS",
+    "privacyTitle": "ClipFX — Privacy Policy",
+    "supportTitle": "ClipFX — Support & FAQ"
+  },
+  "nav": {
+    "overview": "Overview",
+    "privacy": "Privacy",
+    "support": "Support",
+    "allApps": "All Apps",
+    "switchLanguage": "Switch to Russian"
+  },
+  "hero": {
+    "pill": "iOS 17+ · iPhone & iPad · 100% On-Device",
+    "titleLine1": "Optical video effects.",
+    "titleLine2": "Zero cloud. Zero watermarks.",
+    "subtitle": "ClipFX renders every frame directly on your iPhone or iPad with Apple Metal, Core Image HDR (RGBAh), and Neural Engine depth estimation. Stack effects live and export clean videos without accounts or tracking.",
+    "ctaSupport": "Support & FAQ",
+    "ctaPrivacy": "Privacy Policy"
+  },
+  "effects": {
+    "title": "8 Built-In Effects · Multi-Layer Stack",
+    "lead": "Combine up to 4 visual layers and 1 time layer simultaneously with real-time 1080p preview and instant Before/After comparison.",
+    "items": [
+      {
+        "tag": "Optics",
+        "name": "Tilt-Shift",
+        "desc": "2D Gradient miniature blur plus 3D Optical Scheimpflug focus using on-device Neural Engine depth and Metal bokeh."
+      },
+      {
+        "tag": "Optics",
+        "name": "Radial Blur",
+        "desc": "Interactive focal spotlight with smooth optical falloff and preserved HDR bokeh highlights."
+      },
+      {
+        "tag": "Stylize",
+        "name": "Cinema LUT",
+        "desc": "HDR-safe film tone curve with 4 calibrated looks (Teal & Gold, Kodak Warm, Moody, Crisp) and elliptical vignette."
+      },
+      {
+        "tag": "Stylize",
+        "name": "Dream Glow",
+        "desc": "Two-pass Pro-Mist optical bloom with warm halation around highlights without muddying shadows."
+      },
+      {
+        "tag": "Stylize",
+        "name": "Retro VHS",
+        "desc": "Horizontal analog chroma blur, subtle tape jitter, Super 8 brightness flicker, and HDR-safe film grain."
+      },
+      {
+        "tag": "Stylize",
+        "name": "RGB Glitch",
+        "desc": "Directional chromatic channel shift with musical Beat Pulse attack/decay envelope."
+      },
+      {
+        "tag": "Time",
+        "name": "Auto Timelapse",
+        "desc": "Fit long clips cleanly to any target duration from 5s to 90s for Reels, Shorts, and Stories."
+      },
+      {
+        "tag": "Time",
+        "name": "Speed",
+        "desc": "9 speed steps from 0.25× slow-mo to 8× fast-forward with Preserve Voice Pitch audio mode."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Transparent Free & ClipFX Pro",
+    "lead": "No export traps, no forced trials, and zero watermarks on the free tier.",
+    "freeTag": "Free",
+    "freeTitle": "Everything needed for clean social videos",
+    "freeItems": [
+      "All 8 built-in effects (Tilt-Shift 2D Gradient default) & multi-layer stacking",
+      "Clean 1080p up to 60 fps SDR (H.264 Rec.709) export for TikTok, Reels & Telegram",
+      "Zero watermarks, zero ads, no duration limits",
+      "Test-drive Pro features freely in the live 1080p preview"
+    ],
+    "proTag": "ClipFX Pro · Founders",
+    "proTitle": "Full 4K HDR & 3D Neural Depth Optics",
+    "proItems": [
+      "Original 4K up to 60 fps & 10-bit HDR (HEVC) export",
+      "3D Optical Tilt-Shift powered by on-device Depth Anything V2 & Metal bokeh",
+      "Founders pricing: $19.99 Lifetime (Family Sharing), $14.99/yr Annual, or $2.99/mo Monthly",
+      "Includes all upcoming Pro tools on your Apple Account"
+    ]
+  },
+  "privacy": {
+    "pill": "Effective Date: December 6, 2026",
+    "title": "Privacy Policy",
+    "lead": "ClipFX is built with a strict 100% Local-First architecture. Your media never leaves your device.",
+    "s1Title": "1. Zero Data Collection & Zero Tracking",
+    "s1Body": "ClipFX does not collect, store, sell, or share any personal data, usage analytics, crash telemetry, device identifiers, or advertising IDs (NSPrivacyTracking = false). The app contains no third-party analytics or ad SDKs.",
+    "s2Title": "2. On-Device Media Processing",
+    "s2Body": "All video imports, 3D depth estimation, Apple Metal and Core Image rendering, and exports run exclusively on your iPhone or iPad. Your videos, audio tracks, and metadata are never uploaded to external servers.",
+    "s3Title": "3. Permissions & Local Storage",
+    "s3Items": [
+      {
+        "label": "Photos Library:",
+        "text": "Requested solely to open video clips you select and save exported videos to your library."
+      },
+      {
+        "label": "Files:",
+        "text": "Temporary security-scoped access is used strictly for the file you explicitly pick or export."
+      },
+      {
+        "label": "Local Preferences & Recent Projects:",
+        "text": "Stores only non-identifying UI state (such as dismissed gesture hints and cached Pro entitlement flag) and recent local project settings on your device."
+      }
+    ],
+    "s4Title": "4. In-App Purchases (Apple StoreKit 2)",
+    "s4Body": "Optional ClipFX Pro purchases and subscriptions are processed directly by Apple through StoreKit 2. ClipFX verifies entitlements locally on-device and does not receive your payment card or billing details.",
+    "s5Title": "5. Open-Source Attribution & Contact",
+    "s5Attribution": "On-device 3D Optical depth estimation uses Depth Anything V2 Small (Lihe Yang et al.; Core ML conversion by Apple Inc., Apache License 2.0).",
+    "s5Questions": "Questions? Email"
+  },
+  "support": {
+    "pill": "Help Center",
+    "title": "ClipFX Support",
+    "lead": "Need help with exporting, iCloud clips, or ClipFX Pro? Reach out directly by email — we usually reply within 24–48 hours.",
+    "contactTitle": "Contact Developer",
+    "contactBeforeEmail": "For bug reports, feature ideas, or purchase questions, please email",
+    "contactAfterEmail": "and include your iPhone/iPad model, iOS version, and app version (shown in ⋯ → About ClipFX).",
+    "emailCta": "Email Support",
+    "sdrTitle": "SDR for Social Media vs. Original HDR",
+    "sdrBody": "Some social apps wash out or over-brighten 10-bit Dolby Vision / HLG clips. Choose SDR (Rec.709 H.264) in the Export sheet for consistent colors on TikTok, Instagram Reels, and Telegram, or choose Original HDR (HEVC) with ClipFX Pro to preserve full dynamic range.",
+    "restoreTitle": "Restore Purchases & Subscriptions",
+    "restoreBody": "Open ⋯ → About ClipFX and tap Restore Purchases. ClipFX Pro Lifetime also supports Apple Family Sharing. Subscriptions can be managed or cancelled anytime in iOS Settings → Apple Account → Subscriptions.",
+    "icloudTitle": "iCloud Photos & Storage Space",
+    "icloudBody": "If a selected clip is stored in iCloud Photos, ClipFX shows download progress before opening. Make sure your device has enough free storage for temporary export encoding and an active internet connection for iCloud downloads."
+  },
+  "footer": {
+    "tagline": "On-device optical video effects for iOS & iPadOS. Built for privacy, HDR quality, and speed.",
+    "legals": "Legals",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service (Apple EULA)",
+    "support": "Support",
+    "contact": "Contact Us",
+    "allApps": "All Apps",
+    "copyright": "© 2026 ClipFX. All rights reserved."
+  }
+}

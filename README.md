@@ -1,8 +1,22 @@
-# ClipFX
+# ClipFX Website (Vue 3 SPA)
 
-Website, Privacy Policy, and Support pages for **ClipFX** — an on-device optical & HDR video effects app for iOS and iPadOS (`iOS 17+`).
+Official landing page, Privacy Policy, and Support Center for **ClipFX** (iOS & iPadOS on-device optical video effects app), built with Vue 3, Vite, Vue Router, and Vue I18n, hosted via GitHub Pages (`docs/`).
 
-- **Website:** https://nikalaichyksiarhei.github.io/ClipFX/
+- **Overview:** https://nikalaichyksiarhei.github.io/ClipFX/
 - **Privacy Policy:** https://nikalaichyksiarhei.github.io/ClipFX/privacy/
 - **Support:** https://nikalaichyksiarhei.github.io/ClipFX/support/
-- **Developer Hub:** https://nikalaichyksiarhei.github.io/
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build for GitHub Pages
+
+```bash
+npm run build
+```
+
+Builds into `docs/` with `base: '/ClipFX/'` and automatically generates static HTTP 200 entrypoints for `/privacy/`, `/support/`, and `404.html`.
