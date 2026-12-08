@@ -1,5 +1,5 @@
 (function () {
-  var STORAGE_KEY = 'clipfx_site_lang';
+  var STORAGE_KEY = 'site_lang';
 
   function resolveInitialLang() {
     try {
@@ -15,25 +15,31 @@
       }
     } catch (_) {}
 
-    var navLang = (navigator.language || '').toLowerCase();
-    return navLang.indexOf('ru') === 0 ? 'ru' : 'en';
+    return 'en';
   }
 
   function applyLang(lang) {
-    document.documentElement.setAttribute('data-lang', lang);
-    document.documentElement.setAttribute('lang', lang);
+    var normalized = lang === 'ru' ? 'ru' : 'en';
+    document.documentElement.setAttribute('data-lang', normalized);
+    document.documentElement.setAttribute('lang', normalized);
     var btn = document.getElementById('langToggle');
     if (btn) {
-      btn.textContent = lang === 'en' ? 'RU' : 'EN';
+      btn.textContent = normalized === 'en' ? 'RU' : 'EN';
       btn.setAttribute(
         'aria-label',
-        lang === 'en' ? 'Переключить на русский' : 'Switch to English'
+        normalized === 'en' ? 'Переключить на русский' : 'Switch to English'
       );
     }
   }
 
   var initial = resolveInitialLang();
   applyLang(initial);
+
+  window.addEventListener('storage', function (event) {
+    if (event.key === STORAGE_KEY && (event.newValue === 'en' || event.newValue === 'ru')) {
+      applyLang(event.newValue);
+    }
+  });
 
   document.addEventListener('DOMContentLoaded', function () {
     applyLang(document.documentElement.getAttribute('data-lang') || initial);
